@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#170d17">
+<title>Para mi mini genia ❤️</title>
+<style>
+:root{--bg:#170d17;--rose:#e9a0ad;--cream:#fff1e8;--gold:#e7c58c;--muted:#d7bdc5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#462039 0%,#211221 42%,#100b13 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit}
+#intro{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;position:relative;overflow:hidden}
+.intro-inner{max-width:650px;position:relative;z-index:2}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font:11px Arial,sans-serif}
+h1{font-size:clamp(42px,11vw,76px);font-weight:normal;line-height:1.02;margin:22px 0;color:#ffe7e5;text-shadow:0 0 28px #e99baa55}
+.subtitle{font-size:clamp(16px,4vw,20px);line-height:1.7;color:var(--muted);max-width:490px;margin:0 auto 28px}
+.primary{border:1px solid #e9a0ad88;border-radius:999px;padding:14px 25px;color:#fff4ed;background:linear-gradient(135deg,#8e344f,#55223d);box-shadow:0 8px 30px #0005;cursor:pointer;transition:.25s}
+.primary:active{transform:scale(.97)}
+.rose-mark{font-size:58px;display:block;filter:drop-shadow(0 0 18px #f18aa6);animation:sway 4s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(7deg) scale(1.05)}}
+.stars,.petals{position:absolute;inset:0;pointer-events:none}
+.star{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffe9c7;box-shadow:0 0 12px 3px #f5c7a355;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{to{opacity:.2;transform:scale(.5)}}
+section{padding:76px 20px;max-width:900px;margin:auto;text-align:center}
+.kicker{color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase}
+h2{font-size:clamp(30px,7vw,48px);font-weight:normal;margin:13px 0 14px}
+.lead{color:var(--muted);line-height:1.8;max-width:620px;margin:0 auto}
+.garden{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:34px auto 0;max-width:680px}
+.flower{min-height:150px;border:1px solid #e9a0ad30;border-radius:18px;background:linear-gradient(160deg,#54243c88,#211321aa);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;box-shadow:inset 0 0 30px #e9a0ad0c}
+.flower span{font-size:48px;display:block;animation:bloom 3.5s ease-in-out infinite;filter:drop-shadow(0 0 10px #ff9ab0)}
+.flower:nth-child(2) span{animation-delay:.7s}.flower:nth-child(3) span{animation-delay:1.3s}
+@keyframes bloom{0%,100%{transform:scale(.88) rotate(-5deg)}50%{transform:scale(1.08) rotate(5deg)}}
+.flower small{color:#f3d8d8;margin-top:12px;letter-spacing:.05em}
+.memories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:34px;text-align:left}
+.memory{overflow:hidden;border-radius:18px;border:1px solid #e9a0ad38;background:#2a1928}
+.memory img{width:100%;height:210px;object-fit:cover;display:block;background:linear-gradient(135deg,#75445b,#241b2c)}
+.memory .caption{padding:17px}
+.memory h3{font-size:20px;font-weight:normal;margin:0 0 7px;color:#ffe4e3}
+.memory p{font:14px/1.65 Arial,sans-serif;color:#d9c4cd;margin:0}
+.hint{font:12px/1.6 Arial,sans-serif;color:#bda6b2;margin-top:15px}
+.music{position:fixed;right:15px;bottom:15px;z-index:5;border:1px solid #e9a0ad66;border-radius:999px;padding:11px 15px;background:#291627eF;color:#fff0ec;cursor:pointer;box-shadow:0 5px 22px #0007}
+.letter-wrap{margin:35px auto 0;max-width:650px}
+.letter{background:linear-gradient(145deg,#fff1e7,#f4d9d2);color:#4b2635;border-radius:5px;padding:30px 25px;text-align:left;box-shadow:0 18px 50px #0006;position:relative}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid #b77b7b66;pointer-events:none}
+.letter h3{text-align:center;font-size:27px;font-weight:normal;margin:5px 0 20px}
+.letter p{font-size:16px;line-height:1.9;white-space:pre-line;position:relative}
+.sign{text-align:right;font-style:italic;font-size:19px;color:#873b55}
+footer{text-align:center;padding:30px 15px 50px;color:#bda6b2;font:12px Arial,sans-serif}
+@media(max-width:560px){.garden{grid-template-columns:1fr 1fr}.flower{min-height:130px}.memories{grid-template-columns:1fr}.memory img{height:230px}section{padding:60px 18px}.letter{padding:25px 20px}}
+</style>
+</head>
+<body>
+<div id="intro">
+ <div class="stars" id="stars"></div>
+ <div class="intro-inner">
+  <span class="rose-mark">🌹</span>
+  <div class="eyebrow">Un pequeño universo para ti</div>
+  <h1>Para mi<br>mini genia</h1>
+  <p class="subtitle">Hay regalos que se compran, y hay detalles que nacen del corazón. Este pequeño jardín lo hice pensando en ti.</p>
+  <button class="primary" id="openBtn">Abrir mi sorpresa ♥</button>
+  <p class="hint">Te preparé algo con muchísimo cariño.</p>
+ </div>
+</div>
+<main id="main" hidden>
+ <section>
+  <div class="kicker">Hecho especialmente para ti</div>
+  <h2>Un jardín que florece por ti</h2>
+  <p class="lead">Si cada pensamiento bonito que tengo de ti fuera una flor, no habría jardín en el mundo lo bastante grande para contenerlas todas.</p>
+  <div class="garden">
+   <div class="flower"><span>🌹</span><small>Por tu ternura</small></div>
+   <div class="flower"><span>🌷</span><small>Por tu sonrisa</small></div>
+   <div class="flower"><span>🌺</span><small>Por tu corazón</small></div>
+   <div class="flower"><span>🌸</span><small>Por tu paciencia</small></div>
+   <div class="flower"><span>🌹</span><small>Por cuidarme</small></div>
+   <div class="flower"><span>💐</span><small>Por ser tú</small></div>
+  </div>
+ </section>
+ <section>
+  <div class="kicker">Pequeños momentos, enormes recuerdos</div>
+  <h2>Nuestros recuerdos</h2>
+  <p class="lead">Cada fotografía guarda un instante; cada instante contigo tiene un lugar especial en mi corazón.</p>
+  <div class="memories">
+   <article class="memory"><img src="foto1.jpg" alt="Nuestro recuerdo especial 1"><div class="caption"><h3>Un momento contigo</h3><p>Este espacio es para escribir por qué este recuerdo significa tanto para mí.</p></div></article>
+   <article class="memory"><img src="foto2.jpg" alt="Nuestro recuerdo especial 2"><div class="caption"><h3>Una sonrisa que guardo</h3><p>Hay momentos sencillos que se vuelven inolvidables cuando los comparto contigo.</p></div></article>
+   <article class="memory"><img src="foto3.jpg" alt="Nuestro recuerdo especial 3"><div class="caption"><h3>Mi lugar favorito</h3><p>No importa la distancia: siempre encuentro un lugar bonito cuando pienso en ti.</p></div></article>
+   <article class="memory"><img src="foto4.jpg" alt="Nuestro recuerdo especial 4"><div class="caption"><h3>Y todos los que vienen</h3><p>Este jardín todavía tiene espacio para muchísimos recuerdos más.</p></div></article>
+  </div>
+  <p class="hint">Personaliza esta sección añadiendo tus fotos con los nombres foto1.jpg, foto2.jpg, foto3.jpg y foto4.jpg.</p>
+ </section>
+ <section>
+  <div class="kicker">Unas palabras para ti</div>
+  <h2>La carta que guardaba mi corazón</h2>
+  <p class="lead">Y ahora, mi mini genia, quiero que leas algo que preparé especialmente para ti.</p>
+  <div class="letter-wrap">
+   <div class="letter">
+    <h3>Para mi mini genia ❤️</h3>
+    <p>Mi amor:
+
+Quería regalarte algo diferente, algo que pudieras abrir cuando quisieras y que te recordara lo especial que eres para mí.
+
+Gracias por tu paciencia, por tu cariño, por cuidarme y por esa manera tan bonita que tienes de hacer que mis días sean mejores. Me encanta tu forma de ser y la tranquilidad que siento cuando estoy contigo.
+
+Ojalá estas flores te recuerden que, incluso en los días más normales, hay alguien que piensa en ti con muchísimo amor. No son flores que se marchitan: son un pequeño símbolo de todo lo bonito que despiertas en mí.
+
+Quiero seguir creando recuerdos contigo, acompañarte en tus sueños, celebrar tus alegrías y estar a tu lado cuando las cosas no sean tan fáciles.
+
+Nunca dudes de lo importante que eres para mí. Te quiero muchísimo, mi mini genia.
+
+Gracias por existir y por dejarme ser parte de tu vida.</p>
+    <div class="sign">Con todo mi amor. ❤️</div>
+   </div>
+  </div>
+ </section>
+ <footer>Hecho con cariño, para una persona irrepetible. 🌹</footer>
+</main>
+<audio id="song" src="musica.mp3" loop preload="none"></audio>
+<button class="music" id="musicBtn" hidden>♫ Activar música</button>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<55;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';s.style.opacity=.3+Math.random()*.7;stars.appendChild(s)}
+const song=document.getElementById('song'), musicBtn=document.getElementById('musicBtn');
+document.getElementById('openBtn').addEventListener('click',async()=>{
+ document.getElementById('main').hidden=false;
+ document.getElementById('intro').style.display='none';
+ musicBtn.hidden=false;
+ try{await song.play();musicBtn.textContent='♫ Pausar música'}catch(e){musicBtn.textContent='♫ Activar música'}
+ window.scrollTo(0,0);
+});
+musicBtn.addEventListener('click',async()=>{
+ if(song.paused){try{await song.play();musicBtn.textContent='♫ Pausar música'}catch(e){musicBtn.textContent='♫ No se pudo reproducir'}}
+ else{song.pause();musicBtn.textContent='♫ Activar música'}
+});
+</script>
+</body>
+</html>
